@@ -13,7 +13,7 @@ public class FoodHashTableTest {
         // Test empty table
         System.out.println("Is table empty? " + table.isEmpty());
 
-        // Test insertion, including two IDs that collide
+        // Test insertion
         table.insert(apples);
         table.insert(milk);
         System.out.println("\nTable size after insertion: " + table.getSize());
@@ -35,7 +35,7 @@ public class FoodHashTableTest {
         System.out.println("\nMilk after update:");
         System.out.println(table.search(11));
 
-        // Test deletion of one item in a collision
+        // Test deletion of one item that is in a collision
         table.delete(1);
         System.out.println("\nAfter deleting Apples, Milk is still in the table:");
         System.out.println(table.search(11));
